@@ -17,6 +17,3 @@ Backend-focused SDE building scalable systems with NestJS, PostgreSQL, and AI-po
 - Scalable backend architectures
 - AI-driven product features (LLM integrations)
 - Data pipelines & system optimization
-
-### Currently Working On
-- Scaling job crawler with analytics and performance improvements
