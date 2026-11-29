@@ -1,19 +1,44 @@
-## Hi, I'm Shreyash 👋
-Backend-focused SDE building scalable systems with NestJS, PostgreSQL, and AI-powered workflows.
+# Hi, I'm Shreyash Thaware 👋
 
-### Tech Stack
-- Backend: NestJS, Node.js
-- Frontend: React, Next.js
-- Database: PostgreSQL, Redis
-- AI/LLM: OpenAI APIs, prompt engineering, async processing
-- DevOps: Docker (learning), CI/CD (basic)
+### Software Engineer | Backend Engineering | Full-Stack Development | AI Engineering
 
-### Experience Highlights
-- Built and scaled an **AI-powered interview platform** with dynamic evaluation workflows
-- Developed a **job crawler system** with filtering, scheduling, and data processing pipelines
-- Designed a **dynamic billing & plan engine** with feature-based access control and usage tracking
+I'm a Software Engineer passionate about building scalable applications, developing reliable backend systems, and integrating AI-powered solutions into real-world products.
 
-### What I Work On
-- Scalable backend architectures
-- AI-driven product features (LLM integrations)
-- Data pipelines & system optimization
+I enjoy solving engineering problems, designing APIs, working with cloud infrastructure, and building intelligent applications using modern backend and AI technologies.
+
+## Technical Skills
+
+**Languages:** Python, JavaScript, TypeScript
+
+**Backend:** FastAPI, Node.js, NestJS, Express.js
+
+**Frontend:** React.js, Next.js, Redux Toolkit, Tailwind CSS
+
+**Databases & Caching:** PostgreSQL, Redis
+
+**ORM:** SQLAlchemy, TypeORM
+
+**Cloud & AWS:** AWS EC2, S3, SQS, SES
+
+**DevOps & Infrastructure:** Docker, Linux, PM2, Git, GitHub
+
+**AI & LLM:** LangChain, LangGraph, LLM Integration, AI Agents, Multi-Agent Systems, MCP
+
+## Areas of Interest
+
+- Backend Engineering & API Development
+- System Design & Distributed Systems
+- Scalable Application Architecture
+- Cloud Infrastructure & Microservices
+- AI Agents & Agentic Workflows
+
+## Currently Exploring
+
+- Advanced Python Backend Development
+- System Design & Distributed Systems
+- Cloud Architecture
+- Advanced AI Agent Architectures
+
+---
+
+*Building scalable systems, solving engineering problems, and continuously evolving.*
